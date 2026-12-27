@@ -1,6 +1,10 @@
 ## Hi, I'm Trevor 👋
 I&rsquo;m an accessibility engineer with a bad automation habit. Reading a baker&rsquo;s dozen books, finishing none ever. I&rsquo;ll start blogging again (eventually) at [Continuum Design](https://continuumdesign.net)
 
+## My repos look different now
+
+This year was the advent of AI and consequently, AI slop. I reduced my public footprint somewhat, removing or archiving old repositories of things that weren't being developed or no longer meaningful. I'm still online and doing as much or more than ever. Just using private repositories more now, so I can keep better tabs on the security and upkeep of my code. Trying to be a good steward, keep a useful presence, and be mindful of the realities of this brave new world.
+
 ## In the meantime, here's my avatar
 
 ![AI-generated hero image. The character looks like a cross between David Hasselhoff and Wolverine. He has a blue A-shirt and looks like he could deadlift about 700 pounds.](https://github.com/user-attachments/assets/94392fb1-d7fb-428d-b484-a5fabf576dc6)
